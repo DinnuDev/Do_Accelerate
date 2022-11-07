@@ -1,0 +1,62 @@
+[
+    {
+        "name" : "clipboard outline",
+        "title" : "SETUP",
+        "description" : "How to set up study"
+    },
+    {
+        "name" : "settings",
+        "title" : "DASHBOARD",
+        "description" : "How to Configure Studydashboard"
+    },
+    {
+        "name" : "puzzle piece",
+        "title" : "RECOMMENDATION",
+        "description" :"How to Shop Recommendations"
+    },
+    {
+        "name" : "book",
+        "title" : "EXPORT",
+        "description": "A guide how to export reports"
+    },
+    {
+        "name" : "puzzle piece",
+        "title" : "RECOMMANDATION",
+        "description" :"How to Shop Recommandations"
+    },
+    {
+        "name" : "book",
+        "title" : "EXPORT",
+        "description": "A guide how to export reports"
+    },
+    {
+        "name" : "clipboard outline",
+        "title" : "SETUP",
+        "description" : "How to set up study"
+    },
+    {
+        "name" : "settings",
+        "title" : "DASHBOARD",
+        "description" : "How to Configure Studydashboard"
+    },
+    {
+        "name" : "book",
+        "title" : "EXPORT",
+        "description": "A guide how to export reports"
+    },
+    {
+        "name" : "clipboard outline",
+        "title" : "SETUP",
+        "description" : "How to set up study"
+    },
+    {
+        "name" : "settings",
+        "title" : "DASHBOARD",
+        "description" : "How to Configure Studydashboard"
+    },
+    {
+        "name" : "book",
+        "title" : "EXPORT",
+        "description": "A guide how to export reports"
+    }
+]

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="22" height="22" viewBox="0 0 22 22">
+  <defs>
+    <clipPath id="clip-path">
+      <rect width="22" height="22" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Repeat_Grid_3" data-name="Repeat Grid 3" clip-path="url(#clip-path)">
+    <g transform="translate(-152 -237)">
+      <g id="Group_5" data-name="Group 5" transform="translate(-242.675 -162.675)">
+        <g id="Rectangle_14" data-name="Rectangle 14" transform="translate(394.675 399.675)" fill="none" stroke="#b0b0b0" stroke-linejoin="round" stroke-width="1">
+          <rect width="22" height="16" rx="3" stroke="none"/>
+          <rect x="0.5" y="0.5" width="21" height="15" rx="2.5" fill="none"/>
+        </g>
+        <g id="Polygon_1" data-name="Polygon 1" transform="translate(401.675 414.675)" fill="none">
+          <path d="M4.5,0,9,7H0Z" stroke="none"/>
+          <path d="M 4.5 1.849262237548828 L 1.831668376922607 6 L 7.168331146240234 6 L 4.5 1.849262237548828 M 4.5 0 L 9 7 L 0 7 L 4.5 0 Z" stroke="none" fill="#b0b0b0"/>
+        </g>
+      </g>
+      <path id="ic_textsms_24px" d="M9.712,11.5H7V9H9.712Zm5.425,0H12.425V9h2.712Zm5.425,0H17.85V9h2.713Z" transform="translate(149 232)" fill="none" stroke="#95989a" stroke-width="1"/>
+      <path id="ic_textsms_24px-2" data-name="ic_textsms_24px" d="M9.712,11.5H7V9H9.712Zm5.425,0H12.425V9h2.712Zm5.425,0H17.85V9h2.713Z" transform="translate(149 238)" fill="none" stroke="#95989a" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

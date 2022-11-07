@@ -1,0 +1,127 @@
+{
+    "crf": [
+
+        {
+            "assessment_id": 1,
+            "name": "Vital Signs",
+            "domain": "crf",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true 
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        },
+        {
+            "assessment_id": 2,
+            "name": "Demography",
+            "domain": "Any",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        },{
+            "assessment_id": 3,
+            "name": "Vital Signs 2",
+            "domain": "Any",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        },{
+            "assessment_id": 4,
+            "name": "Vital Signs3",
+            "domain": "crf",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true 
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        }
+    ],
+    "non_crf": [
+        {
+            "assessment_id": 5,
+            "name": "Medical History",
+            "domain": "crf",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        },
+        {
+            "assessment_id": 6,
+            "name": "Adverse",
+            "domain": "Any",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        }
+    ],
+    "idontknow": [
+        {
+            "assessment_id": 7,
+            "name": "Smoking",
+            "domain": "crf",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        },
+        {
+            "assessment_id": 8,
+            "name": "Medical Study",
+            "domain": "Any",
+            "mapProtocolSections": [
+                {
+                    "id": "1",
+                    "ischecked": true
+                },
+                {
+                    "id": "2",
+                    "ischecked": false
+                }
+            ]
+        }
+    ]
+}

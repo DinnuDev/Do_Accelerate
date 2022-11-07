@@ -1,0 +1,133 @@
+{
+  "checkActions" : [
+    { "key": "", "text": "", "value": "" },
+    { "key": "Open Query", "text": "Open Query", "value": "Open Query" },
+    { "key": "Merge Matrix", "text": "Merge Matrix", "value": "Merge Matrix" },
+    { "key": "CustomFunction", "text": "CustomFunction", "value": "CustomFunction" },
+    { "key": "IsPresent", "text": "IsPresent", "value": "IsPresent" },
+    { "key": "Add Matrix", "text": "Add Matrix", "value": "Add Matrix" },
+    { "key": "Add Form", "text": "Add Form", "value": "Add Form" },
+    { "key": "Set Dynamic Search List", "text": "Set Dynamic Search List", "value": "Set Dynamic Search List" },
+    { "key": "Set DataPoint", "text": "Set DataPoint", "value": "Set DataPoint" },
+    { "key": "Set Datapoint Visible", "text": "Set Datapoint Visible", "value": "Set Datapoint Visible" },
+    { "key": "Set Non Conformant", "text": "Set Non Conformant", "value": "Set Non Conformant" },
+    { "key": "Set Subject Status", "text": "Set Subject Status", "value": "Set Subject Status" },
+    { "key": "Set Subject Name", "text": "Set Subject Name", "value": "Set Subject Name" },
+    { "key": "Send Message", "text": "Send Message", "value": "Send Message" },
+    { "key": "Update Form Name", "text": "Update Form Name", "value": "Update Form Name" },
+    { "key": "Update Folder Name", "text": "Update Folder Name", "value": "Update Folder Name" },
+    { "key": "Set Time Zero", "text": "Set Time Zero", "value": "Set Time Zero" },
+    { "key": "Set Time Forward", "text": "Set Time Forward", "value": "Set Time Forward" },
+    { "key": "Add Comment", "text": "Add Comment", "value": "Add Comment" },
+    { "key": "Add Deviation", "text": "Add Deviation", "value": "Add Deviation" },
+    { "key": "Place Sticky", "text": "Place Sticky", "value": "Place Sticky" },
+    { "key": "Requires Review", "text": "Requires Review", "value": "Requires Review" }
+    , { "key": "Requires Verification", "text": "Requires Verification", "value": "Requires Verification" }
+    , { "key": "Set Secondary Subject Name", "text": "Set Secondary Subject Name", "value": "Set Secondary Subject Name" }
+    , { "key": "Set Form Requires Signature", "text": "Set Form Requires Signature", "value": "Set Form Requires Signature" }
+    , { "key": "Set Folder Requires Signature", "text": "Set Folder Requires Signature", "value": "Set Folder Requires Signature" }
+    , { "key": "Set Subject Requires Signature", "text": "Set Subject Requires Signature", "value": "Set Subject Requires Signature" },
+    { "key": "Set Site Information", "text": "Set Site Information", "value": "Set Site Information" },
+    { "key": "Unique Subject Name", "text": "Unique Subject Name", "value": "Unique Subject Name" },
+    { "key": "Mark Activity Complete", "text": "Mark Activity Complete", "value": "Mark Activity Complete" }
+  ],
+  "checkTypeOptions" : [
+    { "key": "", "text": "", "value": "" },
+    {
+      "key": "Global standard",
+      "text": "Global standard",
+      "value": "Global standard"
+    },
+    {
+      "key": "Global flexible",
+      "text": "Global flexible",
+      "value": "Global flexible"
+    },
+    { "key": "Study specific", "text": "Study specific", "value": "Study specific" },
+    {
+      "key": "Therapeutic area standard",
+      "text": "Therapeutic area standard",
+      "value": "Therapeutic area standard"
+    },
+    {
+      "key": "Therapeutic area flexible",
+      "text": "Therapeutic area flexible",
+      "value": "Therapeutic area flexible"
+    }
+  ],
+  "EditCheckCategoryOptions" :[
+    { "key": "", "text": "", "value": "" },
+    { "key": "Edit check", "text": "Edit check", "value": "Edit check" },
+    { "key": "Derivation", "text": "Derivation", "value": "Derivation" },
+    { "key": "Dynamic", "text": "Dynamic", "value": "Dynamic" },
+    {
+      "key": "Custom function",
+      "text": "Custom function",
+      "value": "Custom function"
+    },
+    { "key": "eSAE", "text": "eSAE", "value": "eSAE" }
+  ],
+  "markingGroup" : [
+    {"key":"","text":"","value":""},
+     {"key":"Site from System","text":"Site from System","value":"Site from System"},
+     {"key":"DM from System","text":"DM from System","value":"DM from System"},
+     {"key":"FM from System","text":"FM from System","value":"FM from System"},
+     {"key":"SDP from System","text":"SDP from System","value":"SDP from System"},
+     {"key":"Site from Field Monitor","text":"Site from Field Monitor","value":"Site from Field Monitor"},
+     {"key":"Site from Data Manager","text":"Site from Data Manager","value":"Site from Data Manager"},
+     {"key":"Site from Medical Review","text":"Site from Medical Review","value":"Site from Medical Review"},
+     {"key":"Site from Clinical Review","text":"Site from Clinical Review","value":"Site from Clinical Review"}
+ ],
+ "TypeofMedicalReviewOptions": [
+  { "key": "", "text": "", "value": "" },
+  { "key": "Standard", "text": "Standard", "value": "Standard" },
+  { "key": "Expedited", "text": "Expedited", "value": "Expedited" }
+],
+ "protocolDeviationCodedTerm" : [
+  {"key":"","text":"","value":""},
+  {"key":"Selection criteria not met","text":"Selection criteria not met","value":"Selection criteria not met"},
+  {"key":"Subject not withdrawn as per protocol","text":"Subject not withdrawn as per protocol","value":"Subject not withdrawn as per protocol"},
+  {"key":"Treatment Deviation","text":"Treatment Deviation","value":"Treatment Deviation"},
+  {"key":"Prohibited Con Med","text":"Prohibited Con Med","value":"Prohibited Con Med"},
+  {"key":"Other Deviation","text":"Other Deviation","value":"Other Deviation"}
+],
+"CheckActionsWithECDerivation" : [
+  { "key": "", "text": "", "value": "" },
+  { "key": "Set DataPoint", "text": "Set DataPoint", "value": "Set DataPoint" }
+],
+"CheckActionsWithECDynamic" : [
+  { "key": "", "text": "", "value": "" },
+  { "key": "Merge Matrix", "text": "Merge Matrix", "value": "Merge Matrix" },
+  { "key": "CustomFunction", "text": "CustomFunction", "value": "CustomFunction" },
+  { "key": "IsPresent", "text": "IsPresent", "value": "IsPresent" },
+  { "key": "Add Matrix", "text": "Add Matrix", "value": "Add Matrix" },
+  { "key": "Add Form", "text": "Add Form", "value": "Add Form" },
+  { "key": "Set Datapoint Visible", "text": "Set Datapoint Visible", "value": "Set Datapoint Visible" },
+  { "key": "Set Non Conformant", "text": "Set Non Conformant", "value": "Set Non Conformant" },
+  { "key": "Set Subject Status", "text": "Set Subject Status", "value": "Set Subject Status" },
+  { "key": "Set Subject Name", "text": "Set Subject Name", "value": "Set Subject Name" },
+  { "key": "Send Message", "text": "Send Message", "value": "Send Message" },
+  { "key": "Update Form Name", "text": "Update Form Name", "value": "Update Form Name" },
+  { "key": "Update Folder Name", "text": "Update Folder Name", "value": "Update Folder Name" },
+  { "key": "Set Time Zero", "text": "Set Time Zero", "value": "Set Time Zero" },
+  { "key": "Set Time Forward", "text": "Set Time Forward", "value": "Set Time Forward" },
+  { "key": "Requires Review", "text": "Requires Review", "value": "Requires Review" }
+  , { "key": "Requires Verification", "text": "Requires Verification", "value": "Requires Verification" }
+  , { "key": "Set Secondary Subject Name", "text": "Set Secondary Subject Name", "value": "Set Secondary Subject Name" }
+  , { "key": "Set Form Requires Signature", "text": "Set Form Requires Signature", "value": "Set Form Requires Signature" }
+  , { "key": "Set Folder Requires Signature", "text": "Set Folder Requires Signature", "value": "Set Folder Requires Signature" }
+  , { "key": "Set Subject Requires Signature", "text": "Set Subject Requires Signature", "value": "Set Subject Requires Signature" },
+  { "key": "Set Site Information", "text": "Set Site Information", "value": "Set Site Information" },
+  { "key": "Unique Subject Name", "text": "Unique Subject Name", "value": "Unique Subject Name" },
+  { "key": "Mark Activity Complete", "text": "Mark Activity Complete", "value": "Mark Activity Complete" }
+],
+"CheckActionsWithECEditCheck" : [
+  { "key": "", "text": "", "value": "" },
+  { "key": "Open Query", "text": "Open Query", "value": "Open Query" },
+  { "key": "Add Comment", "text": "Add Comment", "value": "Add Comment" },
+  { "key": "Add Deviation", "text": "Add Deviation", "value": "Add Deviation" },
+   { "key": "Place Sticky", "text": "Place Sticky", "value": "Place Sticky" }
+]
+
+
+}

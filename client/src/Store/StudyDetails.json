@@ -1,0 +1,296 @@
+
+{
+  "status": "SUCCESS",
+  "code": "200",
+  "message": "The data retrieved successfully",
+  "results": {
+      "study_details": {
+          "id": "edttctjt454e",
+          "doc_types": "study_details",
+          "pedriatic_study": false,
+          "planned_fpfv": "24-06-2020",
+          "project_code": "LAG525",
+          "title": "A phase II open-label, randomized, three-arm, multicenter study of LAG525 given in combination with spartalizumab (PDR001), or with spartalizumab and carboplatin, or with carboplatin, as first or second line therapy in patients with advanced triple-negative breast cancer",
+          "healthy_volunteer": false,
+          "protocol_version": "",
+          "study_code": "CLAG525B2101",
+          "interventional_study": true,
+          "study_indication": "Triple negative breast cancer",
+          "study_phase": "II",
+          "last_upload": "24.02.2020"
+      },
+      "assessment_details": [
+          {
+              "id": "df73gr753hggd6@ey45",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "CRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": "Treatment beyond progression ICF"
+          },
+          {
+              "id": "df73gr753hggd6@ey25",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "CRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": " 1 Treatment beyond progression ICF"
+          },
+          {
+              "id": "df73gr753hggd6@ey42",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "CRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": "2 Treatment beyond progression ICF"
+          },
+          {
+              "id": "df73gr753hg2d6@ey45",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "CRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": "4 Treatment beyond progression ICF"
+          },
+          {
+              "id": "df73gr753hgrgd6@ey45",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "CRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": "5 Treatment beyond progression ICF"
+          },
+          {
+              "id": "df73gr752hggd6@ey45",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "CRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": "6Treatment beyond progression ICF"
+          },
+          {
+              "id": "df73gr753hwg3d6@ey45",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "NONCRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": "er Treatment beyond progression ICF"
+          },
+           {
+              "id": "df73gr753hdwg3d6@ey45",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "NONCRF",
+              "map_protocol_sections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  }
+              ],
+              "name": "We Treatment beyond progression ICF"
+          },
+          {
+            "id": "df73gr753hggd6@ey42",
+            "study_code": "CLAG525B2101",
+            "domain":"",
+            "doc_types": "assesment_details",
+            "assessment_type": "NONCRF",
+            "map_protocol_sections": [
+                {
+                    "id": "6",
+                    "ischecked": true
+                }
+            ],
+            "name": "Treatment beyond progression ICF"
+        },{
+            "id": "df73gr753hggd6@ey41",
+            "study_code": "CLAG525B2101",
+            "domain":"",
+            "doc_types": "assesment_details",
+            "assessment_type": "IDK",
+            "map_protocol_sections": [
+                {
+                    "id": "6",
+                    "ischecked": true
+                }
+            ],
+            "name": "Treatment beyond progression f ICF"
+        },
+          {
+              "id": "df73gr753hggd6@ey46",
+              "study_code": "CLAG525B2101",
+              "domain":"",
+              "doc_types": "assesment_details",
+              "assessment_type": "CRF",
+              "mapProtocolSections": [
+                  {
+                      "id": "6",
+                      "ischecked": true
+                  },
+                  {
+                      "id": "6.1",
+                      "ischecked": true
+                  }
+              ],
+              "name": "Demography"
+          },{
+            "id": "df73gr753hggd6@ey50",
+            "study_code": "CLAG525B2101",
+            "domain":"",
+            "doc_types": "assesment_details",
+            "assessment_type": "CRF",
+            "map_protocol_sections": [
+                {
+                    "id": "6",
+                    "ischecked": true
+                }
+            ],
+            "name": "Treatment beyond progression ICR"
+        }
+      ],
+      "mapped_protocol": [
+          {
+              "id": "df73gr753hggd6*$ed",
+              "doc_types": "assement_description",
+              "study_code": "CLAG525B2101",
+              "mapProtocolData": [
+                  {
+                      "description": "",
+                      "id": "6",
+                      "title": "<h1>Treatment</h1>"
+                  },
+                  {
+                      "description": "<p>For this study, the investigational drugs are LAG525 and spartalizumab (PDR001). The study treatment was defined as LAG525 and spartalizumab or LAG525 with or without spartalizumab in combination with carboplatin. With protocol amendment 3, enrollment to Arm 1 (LAG525 + spartalizumab) was prematurely closed. Subsequent enrolled subjects will be randomized to either Arm 2 (LAG525 + spartalizumab + carboplatin) or Arm 3 (LAG525 + carboplatin).</p><p>All drugs will be administered as infusion.</p><p>Infusion must take place in a facility with appropriate resuscitation equipment available at the bedside and a physician readily available during the period of drug administration. The subject should be closely observed for potential infusion-related reactions including rigors, chills, wheezing, pruritus, flushing, rash, hypotension, hypoxemia, and fever and the vital signs should be monitored more frequently if clinically indicated, during infusions and for at least 2 hours after the last infusion for the first 2 cycles. The same close observation may be applied for the subsequent cycles if medically indicated.</p><p>All dosages prescribed and administered to subjects and all dose interruptions and changes during the study must be recorded on the appropriate electronic Case Report Form (eCRF) page.</p>",
+                      "id": "6.1",
+                      "title": "<h2>Study treatment</h2>"
+                  },
+                  {
+                      "description": "<p>LAG525 and spartalizumab will be supplied by Novartis Drug Supply Management or its designee in vials as a liquid formulation for infusion.</p><p>Carboplatin packaging and labeling will be performed according to locally available supplies of carboplatin.</p><h3>Table 6-1\tInvestigational and combination drug</h3><table style=width:100%><tr><th>Investigational/ Combination Drug (Name and Strength)</th><th>Pharmaceutical Dosage Form</th><th>Route of Administration</th><th>Supply Type</th><th>Sponsor (global or local)</th></tr><tr><td>LAG525 100mg</td><td>Concentrate for solution for infusion</td><td>Intravenous use</td><td>Open-label patient specific; vials</td><td>Sponsor global</td></tr><tr><td>spartalizumab 100mg</td><td>Concentrate for solution for infusion</td><td>Intravenous use</td><td>Open-label patient specific; vials</td><td>Sponsor global</td></tr><tr><td>carboplatin 10mg/mL</td><td>Concentrate for solution for infusion</td><td>Intravenous use</td><td>Open-label bulk supply; vials</td><td>Local</td></tr></table>",
+                      "id": "6.1.1",
+                      "title": "<h3>Investigational and control drugs</h3>"
+                  },
+                  {
+                      "description": "<p>The recommended dose for the combination of LAG525 + spartalizumab and single agent dose of LAG525 have already been established ([CLAG525X2101C], ) and will remain constant at the established RDE (LAG525 400mg and spartalizumab 300mg both i.v. every 21 days).</p><p>Carboplatin will be dosed per AUC 6 given intravenously on day 1 of every 3-week cycle.</p><p>All drugs should be given on the same day.</p><h3>Table 6-2\tDosing regimen</h3><table style=width:100%><tr><th>Dose Level</th><th>LAG525 (i.v.) mg </th><th>spartalizumab  (i.v.) mg </th><th>carboplatin<br>(i.v.) </th></tr><tr><td>Starting Dose</td><td>400mg Q3W</td><td>300mg Q3W</td><td>AUC 6 Q3W</td></tr></table>",
+                      "id": "6.1.1.1",
+                      "title": "<h3>Treatment regimen</h3>"
+                  }
+              ]
+          }
+      ],
+      "visit_details": [
+          {
+              "id": "djsfjfhui72389613#fw",
+              "doc_types": "visit_details",
+              "day": "-21 to -1",
+              "epoch": "Screening",
+              "folderLevelDynamic": "",
+              "folderName": "",
+              "folderOID": "10",
+              "month": "",
+              "study_code": "CLAG525B2101",
+              "visitName": "",
+              "visitNumber": "",
+              "week": ""
+          },
+          {
+              "id": "djsfjfhui72389613#fh",
+              "doc_types": "visit_details",
+              "day": "1",
+              "epoch": "Treatment",
+              "folderLevelDynamic": "",
+              "folderName": "Cycle 1 Day 1",
+              "folderOID": "1010",
+              "month": "",
+              "study_code": "CLAG525B2101",
+              "visitName": "",
+              "visitNumber": "",
+              "week": ""
+          }
+      ],
+      "assessment_schedules": [
+          {
+              "id": "yttiyurirt6745",
+              "study_code": "CLAG525B2101",
+              "doc_types": "assessment_schedules",
+              "assessment_id": "df73gr753hggd6@ey46",
+              "is_checked": true,
+              "visit_id": "djsfjfhui72389613#fh"
+          },
+          {
+              "id": "kfghrghytu56",
+              "study_code": "CLAG525B2101",
+              "doc_types": "assessment_schedules",
+              "assessment_id": "df73gr753hggd6@ey46",
+              "is_checked": false,
+              "visit_id": "djsfjfhui72389613#fw"
+          }
+      ],
+      "users_listings": [
+          {
+              "user_id":"1",
+              "Name": "Heather Clark ",
+              "Designation": " Designation",
+              "Role": "Data Manager",
+              "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+          },
+          {
+              "user_id":"2",
+              "Name": " Heather Clark",
+              "Designation": " Designation",
+              "Role": "DB developer",
+              "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+          },
+          {
+              "user_id":"3",
+              "Name": " Heather Clark",
+              "Designation": " Designation",
+              "Role": "Clinical Scientist",
+              "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+          }
+      ]
+
+  }
+}

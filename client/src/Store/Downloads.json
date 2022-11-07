@@ -1,0 +1,112 @@
+[
+    {
+        "Id" : "1",
+        "Name" : "Study",
+        "Type" : "Type of Data",
+        "Data" : "Data Supplier/Vendor Name",
+        "Document" : "Document Version Number/Name",
+        "Method1" : "Method1",
+        "Method2" : "Method2",
+        "QSCAT1" : "QSCAT1",
+        "QSCAT2" : "QSCAT2"
+    },
+    {
+        "Id" : "2",
+        "Name" : "ABCD123",
+        "Type" : "Biometer",
+        "Data" : "Navigate",
+        "Document" : "18th July 2020",
+        "Method1" : "Fluorescent",
+        "Method2" : "Fluorescense",
+        "QSCAT1" : "immunohistochemistry",
+        "QSCAT2" : "Quantative polymerise chain reaction"
+    },
+    {
+        "Id" : "3",
+        "Name" : "PQR123",
+        "Type" : "Central Lab",
+        "Data" : "Q2 solution",
+        "Document" : "18th July 2020",
+        "Method1" : "",
+        "Method2" : "",
+        "QSCAT1" : "",
+        "QSCAT2" : ""
+    },
+    {
+        "Id" : "4",
+        "Name" : "ABCD123",
+        "Type" : "Biometer",
+        "Data" : "Navigate",
+        "Document" : "18th July 2020",
+        "Method1" : "Fluorescent",
+        "Method2" : "Fluorescense",
+        "QSCAT1" : "immunohistochemistry",
+        "QSCAT2" : "Quantative polymerise chain reaction"
+    },
+    {
+        "Id" : "5",
+        "Name" : "ABCD123",
+        "Type" : "Biometer",
+        "Data" : "Navigate",
+        "Document" : "18th July 2020",
+        "Method1" : "Fluorescent",
+        "Method2" : "Fluorescense",
+        "QSCAT1" : "immunohistochemistry",
+        "QSCAT2" : "Quantative polymerise chain reaction"
+    },
+    {
+        "Id" : "6",
+        "Name" : "PQR123",
+        "Type" : "Central Lab",
+        "Data" : "Q2 solution",
+        "Document" : "18th July 2020",
+        "Method1" : "",
+        "Method2" : "",
+        "QSCAT1" : "",
+        "QSCAT2" : ""
+    },
+    {
+        "Id" : "7",
+        "Name" : "PQR123",
+        "Type" : "Central Lab",
+        "Data" : "Q2 solution",
+        "Document" : "18th July 2020",
+        "Method1" : "",
+        "Method2" : "",
+        "QSCAT1" : "",
+        "QSCAT2" : ""
+    },
+    {
+        "Id" : "8",
+        "Name" : "PQR123",
+        "Type" : "Central Lab",
+        "Data" : "Q2 solution",
+        "Document" : "18th July 2020",
+        "Method1" : "",
+        "Method2" : "",
+        "QSCAT1" : "",
+        "QSCAT2" : ""
+    },
+    {
+        "Id" : "9",
+        "Name" : "PQR123",
+        "Type" : "Central Lab",
+        "Data" : "Q2 solution",
+        "Document" : "18th July 2020",
+        "Method1" : "",
+        "Method2" : "",
+        "QSCAT1" : "",
+        "QSCAT2" : ""
+    },
+    {
+        "Id" : "10",
+        "Name" : "PQR123",
+        "Type" : "Central Lab",
+        "Data" : "Q2 solution",
+        "Document" : "18th July 2020",
+        "Method1" : "",
+        "Method2" : "",
+        "QSCAT1" : "",
+        "QSCAT2" : ""
+    }
+]

@@ -1,0 +1,63 @@
+[
+    {
+
+      "Id" : "STY_DER_DMG001_001",
+      "text": "CIDD001D2401",
+      "Description1": "RACE",
+      "Description2": "If no RACE option is checked then fire query",
+      "isDerivative": "true",
+      "isIncorrect": "true"
+  
+    },
+    {
+
+        "Id" : "STY_CF_DMG001_002",
+        "text": "CIDD001D2401",
+        "Description1": "AGE",
+        "Description2": "If no RACE option is checked then fire query",
+        "isDerivative": "false",
+        "isIncorrect": "false"
+    
+    },
+    {
+
+        "Id" : "STY_CF_DMG001_003",
+        "text": "CIDD001D2401",
+        "Description1": "COUNTRY",
+        "Description2": "If no RACE option is checked then fire query",
+        "isDerivative": "false",
+        "isIncorrect": "true"
+    
+    },
+    {
+
+        "Id" : "STY_CF_DMG001_004",
+        "text": "CIDD001D2401",
+        "Description1": "AESER",
+        "Description2": "If no RACE option is checked then fire query",
+        "isDerivative": "false",
+        "isIncorrect": "true"
+    
+    },
+    {
+
+        "Id" : "STY_CF_DMG001_005",
+        "text": "CIDD001D2401",
+        "Description1": "RACE",
+        "Description2": "If no RACE option is checked then fire query",
+        "isDerivative": "false",
+        "isIncorrect": "false"
+    
+    },
+    {
+
+        "Id" : "STY_CF_DMG001_006",
+        "text": "CIDD001D2401",
+        "Description1": "AGE",
+        "Description2": "If no RACE option is checked then fire query",
+        "isDerivative": "false",
+        "isIncorrect": "false"
+    
+    }
+  ]
+  

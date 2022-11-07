@@ -1,0 +1,60 @@
+{
+    "studyID": 1,
+    "link": [
+        {
+            "visit_id": 1,
+            "assessment_id": 1,
+            "is_checked": true
+        },
+        {
+            "visit_id": 2,
+            "assessment_id": 1,
+            "is_checked": true
+        },
+        {
+            "visit_id": 3,
+            "assessment_id":1,
+            "is_checked": false
+        },
+        {
+            "visit_id": 4,
+            "assessment_id": 1,
+            "is_checked": false
+        },
+        {
+            "visit_id": 5,
+            "assessment_id": 2,
+            "is_checked": false
+        },
+        {
+            "visit_id": 6,
+            "assessment_id": 1,
+            "is_checked": false
+        },
+        {
+            "visit_id": 7,
+            "assessment_id": 1,
+            "is_checked": true
+        },
+        {
+            "visit_id": 8,
+            "assessment_id": 1,
+            "is_checked": true
+        },
+        {
+            "visit_id": 1,
+            "assessment_id": 2,
+            "is_checked": true
+        },
+        {
+            "visit_id": 9,
+            "assessment_id": 2,
+            "is_checked": true
+        },
+        {
+            "visit_id": 9,
+            "assessment_id": 3,
+            "is_checked": true
+        }
+    ]
+}

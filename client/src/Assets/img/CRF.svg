@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="94" height="65" viewBox="0 0 50 50">
+  <defs>
+    <clipPath id="clip-CRF">
+      <rect width="50" height="54"/>
+    </clipPath>
+  </defs>
+  <g id="CRF" clip-path="url(#clip-CRF)">
+    <g id="Group_1285" data-name="Group 1285" transform="translate(-53 -407)">
+      <g id="Rectangle_1177" data-name="Rectangle 1177" transform="translate(63 416)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="7" height="8" stroke="none"/>
+        <rect x="0.5" y="0.5" width="6" height="7" fill="none"/>
+      </g>
+      <g id="Group_1284" data-name="Group 1284">
+        <g id="Rectangle_1176" data-name="Rectangle 1176" transform="translate(56 411)" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2">
+          <rect width="44" height="31" rx="3" stroke="none"/>
+          <rect x="1" y="1" width="42" height="29" rx="2" fill="none"/>
+        </g>
+        <g id="Polygon_2" data-name="Polygon 2" transform="translate(69 441)" fill="none">
+          <path d="M10,0,20,13H0Z" stroke="none"/>
+          <path d="M 10 3.280244827270508 L 4.061726570129395 11 L 15.93827247619629 11 L 10 3.280244827270508 M 10 0 L 20 13 L 0 13 L 10 0 Z" stroke="none" fill="#fff"/>
+        </g>
+        <g id="Rectangle_1178" data-name="Rectangle 1178" transform="translate(63 427)" fill="none" stroke="#fff" stroke-width="1">
+          <rect width="7" height="8" stroke="none"/>
+          <rect x="0.5" y="0.5" width="6" height="7" fill="none"/>
+        </g>
+      </g>
+      <g id="Rectangle_1182" data-name="Rectangle 1182" transform="translate(75 416)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="7" height="8" stroke="none"/>
+        <rect x="0.5" y="0.5" width="6" height="7" fill="none"/>
+      </g>
+      <g id="Rectangle_1183" data-name="Rectangle 1183" transform="translate(75 427)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="7" height="8" stroke="none"/>
+        <rect x="0.5" y="0.5" width="6" height="7" fill="none"/>
+      </g>
+      <g id="Rectangle_1184" data-name="Rectangle 1184" transform="translate(87 416)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="7" height="8" stroke="none"/>
+        <rect x="0.5" y="0.5" width="6" height="7" fill="none"/>
+      </g>
+      <g id="Rectangle_1185" data-name="Rectangle 1185" transform="translate(87 427)" fill="none" stroke="#fff" stroke-width="1">
+        <rect width="7" height="8" stroke="none"/>
+        <rect x="0.5" y="0.5" width="6" height="7" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

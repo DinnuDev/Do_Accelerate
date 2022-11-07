@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="17.85" height="20.502" viewBox="0 0 17.85 20.502">
+  <defs>
+    <clipPath id="clip-path">
+      <rect width="17.85" height="20.502" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Repeat_Grid_2" data-name="Repeat Grid 2" clip-path="url(#clip-path)">
+    <g transform="translate(-153.075 -329.027)">
+      <path id="ic_assignment_turned_in_24px" d="M17.978,2.95H14.065a2.762,2.762,0,0,0-5.28,0H4.872A1.918,1.918,0,0,0,3,4.9V18.552A1.918,1.918,0,0,0,4.872,20.5H17.978a1.918,1.918,0,0,0,1.872-1.95V4.9A1.918,1.918,0,0,0,17.978,2.95Zm-6.553,0a.976.976,0,1,1-.936.975A.959.959,0,0,1,11.425,2.95ZM9.553,16.6,5.808,12.7l1.32-1.375,2.425,2.516,6.169-6.426L17.042,8.8Z" transform="translate(150.575 328.527)" fill="none" stroke="#95989a" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

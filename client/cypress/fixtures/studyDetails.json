@@ -1,0 +1,15 @@
+  {
+    "id": "edttctjt454e",
+    "doc_types": "study_details",
+    "pedriatic_study": false,
+    "planned_fpfv": "24-06-2020",
+    "project_code": "LAG525",
+    "title": "A phase II open-label, randomized, three-arm, multicenter study of LAG525 given in combination with spartalizumab (PDR001), or with spartalizumab and carboplatin, or with carboplatin, as first or second line therapy in patients with advanced triple-negative breast cancer",
+    "healthy_volunteer": false,
+    "protocol_version": "",
+    "study_code": "CLAG525B2101",
+    "interventional_study": true,
+    "study_indication": "Triple negative breast cancer",
+    "study_phase": "II",
+    "last_upload": "24.02.2020"
+}

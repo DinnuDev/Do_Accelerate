@@ -1,0 +1,63 @@
+[
+    {
+        "study_code":"CDXSWE34Z",
+        "protocol_title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+        "study_status":"Review",
+        "comment_count":"06",
+        "crf_count":"04",
+        "checks_count":"02",
+        "completeion_date":"23-04-2020"
+    
+    },
+    {
+        "study_code":"CDWKDG00H",
+        "protocol_title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+        "study_status":"Build",
+        "comment_count":"07",
+        "crf_count":"03",
+        "checks_count":"02",
+        "completeion_date":"23-04-2020"
+    
+    },
+    {
+        "study_code":"CDXSWE34Z",
+        "protocol_title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+        "study_status":"Shopping",
+        "comment_count":"03",
+        "crf_count":"02",
+        "checks_count":"01",
+        "completeion_date":"24-06-2020"
+    
+    },
+    {
+        "study_code":"CDWKDG00H",
+        "protocol_title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+        "study_status":"Shopping",
+        "comment_count":"06",
+        "crf_count":"02",
+        "checks_count":"01",
+        "completeion_date":"24-06-2020"
+    
+    },
+    {
+        "study_code":"CDXSWE34Z",
+        "protocol_title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+        "study_status":"Review",
+        "comment_count":"07",
+        "crf_count":"03",
+        "checks_count":"01",
+        "completeion_date":"23-03-2020"
+    
+    },
+    {
+        "study_code":"CDWKDG00H",
+        "protocol_title":"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+        "study_status":"Completed",
+        "comment_count":"02",
+        "crf_count":"01",
+        "checks_count":"02",
+        "completeion_date":"24-04-2020"
+    
+    }
+
+]

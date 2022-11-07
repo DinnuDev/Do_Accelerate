@@ -1,0 +1,10 @@
+{
+    "Study" : ["Study", "StudyCode"],
+    "Type of data":["Type of data"] ,
+    "Table Name" : ["Table Name"],
+    "Vendor": ["Data supplier/Vendor Name", "Vendor Name", "Data Supplier","Manfacturer Name"],
+    "Document Version Date" : ["Document Version Date"],
+    "Document Version": ["Document Version","Document Version Number"],
+    "footer": ["footer","Footer"],
+    "download link": ["sourceLocation"]
+}

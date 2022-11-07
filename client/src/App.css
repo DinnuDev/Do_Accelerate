@@ -1,0 +1,270 @@
+@font-face {
+  font-family: 'Segoe UI Regular';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Segoe UI Regular'), url('Assets/fonts/segoeui.ttf') format('woff');
+  }
+  @font-face {
+    font-family: 'Segoe UI Bold';
+    font-style: normal;
+    font-weight: bold;
+    src: local('Segoe UI Regular'), url('Assets/fonts/segoeuib.ttf') format('woff');
+    }
+
+    @font-face {
+      font-family: 'Segoe UI SemiBOld';
+      font-style: normal;
+      font-weight: normal;
+      src: local('Segoe UI Regular'), url('Assets/fonts/seguisb.ttf') format('woff');
+      }
+  
+  
+  @font-face {
+  font-family: 'Segoe UI Italic';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Segoe UI Italic'), url('Assets/fonts/Segoe UI Italic.woff') format('woff');
+  }
+  
+  
+  @font-face {
+  font-family: 'Segoe UI Bold';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Segoe UI Bold'), url('Assets/fonts/Segoe UI Bold.woff') format('woff');
+  }
+  
+  
+  @font-face {
+  font-family: 'Segoe UI Bold Italic';
+  font-style: normal;
+  font-weight: normal;
+  src: local('Segoe UI Bold Italic'), url('Assets/fonts/Segoe UI Bold Italic.woff') format('woff');
+  }
+@media only screen and (max-width: 1200) {
+  .responsievwidth {
+      width: 450px;
+  }
+}
+
+@media only screen and (min-width: 1200) {
+  .responsievwidth {
+      width: 450px;
+  }
+}
+  body{
+    font-family: "Segoe UI Regular" !important;
+    /*font-size: 14px;*/
+    font-size: 1rem;
+  }
+  .usericon{
+    margin: 0 7px;
+  }
+  .novartislogo{
+    width: 13%;
+  }
+  .novartislogo img{
+    width: 100%;
+  }
+  .leftSidebar{
+    top: 90px;
+    background: #0460a9;
+  }
+  .study_card b{
+    padding-right: 20px;
+  }
+  .StudyValueRight{
+    text-align: right;
+    float: right;
+    padding-left: 7px;
+  }
+  .StudyValue{
+    padding-left: 20px;
+  }
+  .top45{
+    margin-top: 45px;
+  }
+  .blueMenu {
+    background: #0460a9 !important;
+}
+
+:not(:root):fullscreen::backdrop {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  bottom: 0px;
+  left: 0px;
+  background:white;
+}
+:not(:root):fullscreen {
+  overflow-y: auto;
+}
+
+.toastMessage {
+  min-width: 35rem;
+}
+.toastMessage .bounce {
+  border: 1px solid #0460a9;
+}
+.toastMessage .false {
+  display: none !important;
+} 
+
+.ui-alerts {
+  padding: 0px !important;
+}
+.toastMessage .message {
+  background-color: white !important;
+}
+.toastMessage .ui.success.message {
+  box-shadow: none;
+  background-color: #0460a9 !important;
+}
+.toastMessage .ui.warning.message {
+  box-shadow: none;
+}
+
+.toastMessage .ui.error.message {
+  box-shadow: none;
+}
+
+.ui.message>.close.icon {
+  padding-left: 7px !important;
+}
+
+/* Icon Validations */ 
+/* .arrow {
+  position: relative;
+  background: #cbe8f0;
+  width:100%;
+  height: 300px;
+  margin-left: 30px;
+  border-radius: 2px;
+}
+.arrow::after {
+  content: "";
+  position: absolute;
+  border: 10pxsolidtransparent;
+  border-top: 10pxsolid#cbe8f0;
+  top: 10px;
+  left: -10px;
+}  */
+.validMessage{
+    display: flex;
+    top: 25px;
+    margin: 20px 2px 0 13px;
+    font-weight: 400;
+    color: white;
+}
+ .validHeader {
+  display: flex;
+  justify-content: space-between;
+  margin: 20px 2px 31px 15px;
+  /* font-weight: bold; */
+  color: white;
+}
+ .validClose {
+   cursor: pointer;
+   margin-right: 9px;
+ }
+.validContent {
+  margin-bottom: 17px;
+}
+/* Icon Validations*/
+
+/* Toast */
+.toastPopupMessage .ui.message {
+  position: fixed !important;
+    z-index: 999 !important;
+    float: right !important;
+    width: 35rem !important;
+    /* left: 145px; */
+    right: 14px !important;
+    /* top: 0; */
+    transition: auto !important;
+    box-shadow: none !important;
+    border-radius: unset !important;
+    box-shadow: 1px 2px 3px 3px #ccc !important;
+}
+
+.success .ui.message {
+  background: #0460a9 !important;
+}
+
+.warning .ui.message {
+  background: #EC9A1E !important;
+}
+.error .ui.message {
+  background: #E74A21 !important;
+}
+/* Toast */
+.toastMessage {
+  width: 35rem;
+  right: 50px !important;
+}
+
+.toastMessage .ui.success.message .checkmark {
+  color: #ffffff !important;
+  font-size: 16px !important;
+}
+.toastMessage .ui.warning.message .warning {
+  color: #ffffff !important;
+  font-size: 16px !important;
+}
+.toastMessage .ui.error.message .remove {
+  color: #ffffff !important;
+  font-size: 16px !important;
+}
+.toastMessage .close, .warningType .close, .errorType .close {
+  color: #ffffff;
+} 
+
+.ui-alerts {
+  padding: 0px !important;
+  margin-top: 50px !important;
+}
+
+.toastMessage .ui.success.message {
+  box-shadow: 1px 2px 3px 3px #ccc;
+  border-radius: 0 !important;
+}
+.toastMessage .ui.warning.message {
+  box-shadow: 1px 2px 3px 3px #ccc;
+  border-radius: 0 !important;
+}
+
+.toastMessage .ui.error.message {
+  box-shadow: 1px 2px 3px 3px #ccc;
+  border-radius: 0 !important;
+}
+
+.ui.message>.close.icon {
+  padding-right: 18px !important;
+}
+.toastMessage  p{
+color: #ffffff !important;
+}
+
+
+.toastMessage .ui.success.message  {
+  background-color:#0460A9 !important;
+}
+
+.toastMessage .ui.warning.message {
+  background-color:#EC9A1E !important;
+}
+.toastMessage .bounce {
+  border: none;
+}
+
+.toastMessage .ui.error.message {
+    background-color:#E74A21 !important;
+  }
+
+  .toastMessage  i.icon.remove:before {
+    content: "\f071" !important;
+}
+
+ .alsToast {
+ cursor: pointer;
+}

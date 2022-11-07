@@ -1,0 +1,19 @@
+[
+    { "key": "Phase I",  
+        "text": "Phase I", 
+        "value": "Phase I" 
+    },
+    { "key": "Phase II",  
+        "text": "Phase II", 
+        "value": "Phase II "
+    },
+    { "key": "Phase III",  
+        "text": "Phase III", 
+        "value": "Phase III" 
+    },
+    { "key": "Phase IV", 
+         "text": "Phase IV",
+          "value": "Phase IV "
+    }
+    
+]

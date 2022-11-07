@@ -1,0 +1,39 @@
+{
+    "visits" : [
+        {
+            "studyID": "",
+            "visit_id":1,
+            "epoch": "xxxxx",
+            "visitName": "Screening 1",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening",
+            "folderLevelDynamic": "XXXXX"
+        }, {
+            "studyID": "",
+            "visit_id":2,
+            "epoch": "xxxxx",
+            "visitName": "Screening 2",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening",
+            "folderLevelDynamic": "XXXXX"
+        },
+        {
+            "studyID": "",
+            "visit_id":3,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening",
+            "folderLevelDynamic": "XXXXX"
+        }
+    ]
+}

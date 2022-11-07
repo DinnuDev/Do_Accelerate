@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="46" height="25" viewBox="0 0 56 69">
+  <defs>
+    <clipPath id="clip-DTS">
+      <rect width="56" height="69"/>
+    </clipPath>
+  </defs>
+  <g id="DTS" clip-path="url(#clip-DTS)">
+    <path id="ic_assignment_turned_in_24px" d="M45.667,6.556H34.52A8.057,8.057,0,0,0,27,1a8.057,8.057,0,0,0-7.52,5.556H8.333A5.464,5.464,0,0,0,3,12.111V51a5.464,5.464,0,0,0,5.333,5.556H45.667A5.464,5.464,0,0,0,51,51V12.111A5.464,5.464,0,0,0,45.667,6.556ZM27,6.556a2.78,2.78,0,1,1-2.667,2.778A2.732,2.732,0,0,1,27,6.556ZM21.667,45.444,11,34.333l3.76-3.917,6.907,7.167L39.24,19.278,43,23.222Z" transform="translate(1 4)" fill="none" stroke="#fff" stroke-width="2"/>
+  </g>
+</svg>

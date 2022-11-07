@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/static/css/main.f0221fe9.chunk.css",
+    "main.js": "/static/js/main.8352d58b.chunk.js",
+    "main.js.map": "/static/js/main.8352d58b.chunk.js.map",
+    "runtime-main.js": "/static/js/runtime-main.549be430.js",
+    "runtime-main.js.map": "/static/js/runtime-main.549be430.js.map",
+    "static/css/2.7df41cd5.chunk.css": "/static/css/2.7df41cd5.chunk.css",
+    "static/js/2.99be1768.chunk.js": "/static/js/2.99be1768.chunk.js",
+    "static/js/2.99be1768.chunk.js.map": "/static/js/2.99be1768.chunk.js.map",
+    "index.html": "/index.html",
+    "precache-manifest.6ade911f6182cfd3b487c58215eeef4b.js": "/precache-manifest.6ade911f6182cfd3b487c58215eeef4b.js",
+    "service-worker.js": "/service-worker.js",
+    "static/css/2.7df41cd5.chunk.css.map": "/static/css/2.7df41cd5.chunk.css.map",
+    "static/css/main.f0221fe9.chunk.css.map": "/static/css/main.f0221fe9.chunk.css.map",
+    "static/js/2.99be1768.chunk.js.LICENSE.txt": "/static/js/2.99be1768.chunk.js.LICENSE.txt",
+    "static/media/CRF.svg": "/static/media/CRF.150760b9.svg",
+    "static/media/Cart.svg": "/static/media/Cart.268dfbd3.svg",
+    "static/media/DTS.svg": "/static/media/DTS.d8fb5d85.svg",
+    "static/media/Dashboard.svg": "/static/media/Dashboard.40744ba3.svg",
+    "static/media/Edit checks.svg": "/static/media/Edit checks.b53fbcd4.svg",
+    "static/media/Iconticks.svg": "/static/media/Iconticks.cc15b2f9.svg",
+    "static/media/Infoicon.svg": "/static/media/Infoicon.dc00764a.svg",
+    "static/media/Manual r check.svg": "/static/media/Manual r check.e385ea65.svg",
+    "static/media/Novartislogo.svg": "/static/media/Novartislogo.5a58d917.svg",
+    "static/media/Rule files.svg": "/static/media/Rule files.abfe05ea.svg",
+    "static/media/App.css": "/static/media/seguisb.64bf961d.ttf",
+    "static/media/Study Recommendation..svg": "/static/media/Study Recommendation..247255f5.svg",
+    "static/media/Usericon.svg": "/static/media/Usericon.18185b39.svg",
+    "static/media/Warningred.svg": "/static/media/Warningred.79a1edf3.svg",
+    "static/media/assessmentschedule.svg": "/static/media/assessmentschedule.6bca166a.svg",
+    "static/media/semantic.min.css": "/static/media/outline-icons.ef60a4f6.woff",
+    "static/media/iconcancel.svg": "/static/media/iconcancel.8d5fe736.svg",
+    "static/media/visitdd.svg": "/static/media/visitdd.e3326d92.svg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.549be430.js",
+    "static/css/2.7df41cd5.chunk.css",
+    "static/js/2.99be1768.chunk.js",
+    "static/css/main.f0221fe9.chunk.css",
+    "static/js/main.8352d58b.chunk.js"
+  ]
+}

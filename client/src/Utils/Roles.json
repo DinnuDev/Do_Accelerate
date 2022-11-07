@@ -1,0 +1,12 @@
+{
+     "RoleOptions" : [
+    { "key": "DM", "value": "Data Manager", "text": "Data Manager" },
+    { "key": "DBD", "value": "Database Developer", "text": "Database Developer" },
+    { "key": "CL", "value": "CL", "text": "Clinical" },
+    { "key": "TM", "value": "TM", "text": "Study Lead" },
+    { "key": "ST", "value": "ST", "text": "Statistician" },
+    { "key": "PG", "value": "PG", "text": "Programmer" },
+    { "key": "ER", "value": "ER", "text": "Extended Reviewers" }
+    
+  ]
+}

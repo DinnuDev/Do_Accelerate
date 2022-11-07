@@ -1,0 +1,56 @@
+[
+    {
+      "Id": "CIDD03108D",
+  
+      "Description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+  
+      "StudyStatus": "In Review",
+  
+      "Progress": 70,
+  
+      "TasksPending": "",
+  
+      "TasksCompleted": "",
+  
+      "Comments": 3,
+  
+      "Date": ""
+    },
+  
+    {
+      "Id": "CIDD03109D",
+  
+      "Description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+  
+      "StudyStatus": "Built",
+  
+      "Progress": 30,
+  
+      "TasksPending": "2 Tasks Pending",
+  
+      "TasksCompleted": "3/5 Tasks Completed",
+  
+      "Comments": 1,
+  
+      "Date": ""
+    },
+  
+    {
+      "Id": "CIDD03109D",
+  
+      "Description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et",
+  
+      "StudyStatus": "Finished",
+  
+      "Progress": 100,
+  
+      "TasksPending": "",
+  
+      "TasksCompleted": "",
+  
+      "Comments": 0,
+  
+      "Date": "24.02.2020"
+    }
+  ]
+  

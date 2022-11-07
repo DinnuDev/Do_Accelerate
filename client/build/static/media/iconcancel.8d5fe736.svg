@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="25" height="25" viewBox="0 0 25 25">
+  <defs>
+    <clipPath id="clip-icon-_cancel">
+      <rect width="25" height="25"/>
+    </clipPath>
+  </defs>
+  <g id="icon-_cancel" data-name="icon- cancel" clip-path="url(#clip-icon-_cancel)">
+    <g id="Group_1477" data-name="Group 1477" transform="translate(-1713 -2807)">
+      <g id="Ellipse_250" data-name="Ellipse 250" transform="translate(1714 2808)" fill="#fff" stroke="#0460a9" stroke-width="1">
+        <circle cx="11.5" cy="11.5" r="11.5" stroke="none"/>
+        <circle cx="11.5" cy="11.5" r="11" fill="none"/>
+      </g>
+      <path id="Path_545" data-name="Path 545" d="M-.793.347,6.874,8.755,8.244,10.19" transform="translate(1722.074 2814.153)" fill="none" stroke="#0460a9" stroke-width="1"/>
+      <line id="Line_65" data-name="Line 65" y1="10" x2="10" transform="translate(1720.5 2814.5)" fill="none" stroke="#0460a9" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

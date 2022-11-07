@@ -1,0 +1,64 @@
+{
+
+"doc_types":"als_upload",
+"study_code":"ALS_UPLOAD_ACTIVITY_FEED",
+"als_study_code":"CCTL019C2401",
+"status":"Error",
+"user_521": "PALAUAN3",
+"ts":"server time",
+"payload":[{
+	"impactDetails": {
+        "project_code": "CCTL019C_MA",
+        "study_code": "CCTL019C2401",
+        "title": "",
+        "study_indication": "Diffuse large B-cell lymphoma",
+        "healthy_volunteer": false,
+        "study_phase": "Phase IV",
+        "interventional_study": false,
+        "study_status": "Active",
+        "pediatric_study": false,
+        "planned_fpfv": "22-Oct-19",
+        "LPLV": "1-Mar-21",
+        "lock_date": "29-Mar-21",
+        "study_state": "Impact list",
+        "doc_types": "study_details",
+        "protocol_status": "approved",
+        "id": "55537b9d-b816-496e-aeb8-1bf87245d9f8",
+        "_rid": "PO0KAO8L42ijNAAAAAAAAA==",
+        "_self": "dbs/PO0KAA==/colls/PO0KAO8L42g=/docs/PO0KAO8L42ijNAAAAAAAAA==/",
+        "_etag": "\"1c0031d3-0000-0d00-0000-5f4e4d500000\"",
+        "_attachments": "attachments/",
+        "_ts": 1598967120
+    },
+    "type": "default",
+    "DFNMappings": [
+        {
+            "DraftFormName": "Cytokine Release Syndrome",
+            "label": "Cytokine release syndrome, Cytokine release syndrome",
+            "study_code": "CCTL019C2401",
+            "doc_types": "assessment_label",
+            "id": "8216d141-5355-4eb7-8283-34500b2ee548",
+            "_rid": "PO0KAJAsskrMYAAAAAAAAA==",
+            "_self": "dbs/PO0KAA==/colls/PO0KAJAssko=/docs/PO0KAJAsskrMYAAAAAAAAA==/",
+            "_etag": "\"2800a827-0000-0d00-0000-5fe9e3990000\"",
+            "_attachments": "attachments/",
+            "_ts": 1609163673
+        },
+        {
+            "DraftFormName": "Healthcare Resource Utilization - Emergency Room/Hospitalizations",
+            "label": "Hospitalization, Hospitalization",
+            "study_code": "CCTL019C2401",
+            "doc_types": "assessment_label",
+            "id": "0a3e8fae-d5ce-4a18-8e9c-b19ff6c633f1",
+            "_rid": "PO0KAJAsskrNYAAAAAAAAA==",
+            "_self": "dbs/PO0KAA==/colls/PO0KAJAssko=/docs/PO0KAJAsskrNYAAAAAAAAA==/",
+            "_etag": "\"2800c727-0000-0d00-0000-5fe9e3a30000\"",
+            "_attachments": "attachments/",
+            "_ts": 1609163683
+        }
+    ],
+    "Error":[],
+    "message":"Upload Successful. Found new CRF’s, Working on label mapping.",
+    "Warning":""
+}]
+}

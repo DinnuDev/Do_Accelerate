@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="72" height="55" viewBox="0 0 52 61">
+  <defs>
+    <clipPath id="clip-Manual_r_check">
+      <rect width="52" height="61"/>
+    </clipPath>
+  </defs>
+  <g id="Manual_r_check" data-name="Manual r check" clip-path="url(#clip-Manual_r_check)">
+    <path id="ic_assignment_24px" d="M45.667,6.4H34.52a7.936,7.936,0,0,0-15.04,0H8.333A5.383,5.383,0,0,0,3,11.8V49.6A5.383,5.383,0,0,0,8.333,55H45.667A5.383,5.383,0,0,0,51,49.6V11.8A5.383,5.383,0,0,0,45.667,6.4ZM27,6.4a2.7,2.7,0,1,1-2.667,2.7A2.691,2.691,0,0,1,27,6.4Zm5.333,37.8H13.667V38.8H32.333Zm8-10.8H13.667V28H40.333Zm0-10.8H13.667V17.2H40.333Z" transform="translate(-1.4 2)" fill="none" stroke="#9D9D9C" stroke-width="2"/>
+  </g>
+</svg>

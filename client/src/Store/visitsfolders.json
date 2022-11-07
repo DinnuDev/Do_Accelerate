@@ -1,0 +1,253 @@
+
+{
+    "visits" : [
+        {
+            "studyID": "",
+            "visit_id":1,
+            "epoch": "xxxxx",
+            "visitName": "Screening 1",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening1",
+            "folderLevelDynamic": "XXXXX"
+        }, {
+            "studyID": "",
+            "visit_id":2,
+            "epoch": "xxxxx",
+            "visitName": "Screening 2",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening2",
+            "folderLevelDynamic": "XXXXX"
+        },
+        {
+            "studyID": "",
+            "visit_id":3,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening3",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":4,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening4",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":5,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening5",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":6,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening6",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":7,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening7",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":8,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening8",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":9,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening9",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":10,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening10",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":11,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening11",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":12,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening12",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":13,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening13",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":14,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening14",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":15,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening15",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":16,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening16",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":17,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening17",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":18,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening18",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":19,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening19",
+            "folderLevelDynamic": "XXXXX"
+        },{
+            "studyID": "",
+            "visit_id":20,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening20",
+            "folderLevelDynamic": "XXXXX"
+        }
+        ,
+        {
+            "studyID": "",
+            "visit_id":21,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening21",
+            "folderLevelDynamic": "XXXXX"
+        },
+        {
+            "studyID": "",
+            "visit_id":22,
+            "epoch": "xxxxx",
+            "visitName": "Screening 3",
+            "visitNumber": "01",
+            "week": "02",
+            "day": "06",
+            "folderOID": "10",
+            "folderName": "Screening22",
+            "folderLevelDynamic": "XXXXX"
+        }
+    ]
+}
+

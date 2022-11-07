@@ -1,0 +1,85 @@
+[
+    {
+
+      "Id" : "STY_DM_01G",
+      "Text": "Global Library",
+      "Description": "AGE",
+      "Description2": "If no Race option is checked then fire query",
+      "Info" : "Protocol V.10 | Intial Build" 
+  
+    },
+    {
+
+        "Id" : "STY_VAL",
+        "Text": "CID00IDG00",
+        "Description": "COUNTRY_DM001",
+        "Description2": "Category of ECG should be measured",
+        "Info" : "Protocol V.10 | Intial Build" 
+    
+      },
+      {
+
+        "Id" : "GL_DG_001",
+        "Text": "Global Library",
+        "Description": "AEDTH",
+        "Description2": "Category of ECG should be measured",
+        "Info" : "Protocol V.10 | Intial Build" 
+    
+      },
+      
+    {
+
+        "Id" : "STY_DM_01G",
+        "Text": "Global Library",
+        "Description": "AGE",
+        "Description2": "If no Race option is checked then fire query",
+        "Info" : "Protocol V.10 | Intial Build" 
+    
+      },
+      {
+  
+          "Id" : "STY_DM_001",
+          "Text": "Global Library",
+          "Description": "COUNTRY_DM001",
+          "Description2": "Z_Data",
+          "Info" : "Protocol V.10 | Intial Build" 
+      
+        },
+        {
+  
+          "Id" : "GLM_001",
+          "Text": "Global Library",
+          "Description": "AEDTH",
+          "Description2": "Category of ECG should be measured",
+          "Info" : "Protocol V.10 | Intial Build" 
+      
+        },
+        
+    {
+
+        "Id" : "STY_DM_01G",
+        "Text": "Global Library",
+        "Description": "AGE",
+        "Description2": "If no Race option is checked then fire query",
+        "Info" : "Protocol V.10 | Intial Build" 
+    
+      },
+      {
+  
+          "Id" : "STY__001",
+          "Text": "Global Library",
+          "Description": "COUNTRY_DM001",
+          "Description2": "State date should be < end date",
+          "Info" : "Protocol V.10 | Intial Build" 
+      
+        },
+        {
+  
+          "Id" : "GLM_DR_001",
+          "Text": "Global Library",
+          "Description": "AEDTH",
+          "Description2": "COUNTRY",
+          "Info" : "Protocol V.10 | Intial Build" 
+      
+        }
+  ]

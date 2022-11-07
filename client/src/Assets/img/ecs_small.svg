@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="19.258" height="22.91" viewBox="0 0 19.258 22.91">
+  <defs>
+    <clipPath id="clip-path">
+      <rect width="19.258" height="22.91" fill="none"/>
+    </clipPath>
+  </defs>
+  <g id="Repeat_Grid_1" data-name="Repeat Grid 1" clip-path="url(#clip-path)">
+    <g transform="translate(-153.325 -284.545)">
+      <path id="ic_insert_drive_file_24px" d="M6.282,2A2.235,2.235,0,0,0,4.011,4.191L4,21.719A2.235,2.235,0,0,0,6.271,23.91H19.976a2.245,2.245,0,0,0,2.282-2.191V8.573L15.411,2ZM14.27,9.668V3.643l6.276,6.025Z" transform="translate(149.825 283.045)" fill="none" stroke="#95989a" stroke-width="1"/>
+      <g id="Group_402" data-name="Group 402" transform="translate(82.325 -273.952)">
+        <path id="Path_223" data-name="Path 223" d="M0,0H5.269" transform="translate(74.5 569.5)" fill="none" stroke="#95989a" stroke-width="1"/>
+        <line id="Line_20" data-name="Line 20" x2="6.323" transform="translate(74.5 575.296)" fill="none" stroke="#95989a" stroke-width="1"/>
+      </g>
+      <path id="ic_create_24px" d="M3,7.148V8.24H4.13L5.82,6.607,7.464,5.019,6.333,3.927ZM8.338,4.175a.283.283,0,0,0,0-.411l-.705-.681a.308.308,0,0,0-.425,0l-.552.533,1.13,1.092Z" transform="translate(161.963 292.881)" fill="none" stroke="#95989a" stroke-width="1"/>
+    </g>
+  </g>
+</svg>

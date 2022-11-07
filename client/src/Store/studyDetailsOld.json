@@ -1,0 +1,244 @@
+{
+    "protocolID": "",
+    "studyID": "",
+    "projectCode": "XXXXXXXXX",
+    "studyIndication": "COPD",
+    "studyCode": "CIDD001D2402",
+    "studyPhase": "02",
+    "protocolVersion": "",
+    "protocolDescription": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.Ut enim ad minim veniam, quis nostrud exercitation ullamco l laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptaten culpa qui officia Lorem ipsum dolor sitorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et  Ut enim ad minim veniam, quis nostipsum dolor sitorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et  Ut enim ad minim veniam, quis nost ipsum dolor sitorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et  Ut enim ad minim veniam, quis ",
+    "plannedFPFV": "",
+    "interventionalStudy": false,
+    "healthVolunteerStudy": true,
+    "pedriaticVersion": false,
+    "lastUpload":"24.02.2020",
+    "protocolTitle":"Title",
+    "mapProtocolData": [
+      {
+        "id": "100",
+        "title": "Demography",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et"
+      },
+      {
+        "id": "101",
+        "title": "Demography2",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et"
+      }
+    ],
+    "crf": [
+      {
+        "assessment_id": 1,
+        "name": "Vital Signs",
+        "domain": "crf",
+        "mapProtocolSections": [
+          {
+            "id": "100",
+            "ischecked": true
+          }
+        ]
+      },
+      {
+        "assessment_id": 2,
+        "name": "Demography",
+        "domain": "Any",
+        "mapProtocolSections": [
+          {
+            "id": "100",
+            "ischecked": true
+          },
+          {
+            "id": "101",
+            "ischecked": false
+          }
+        ]
+      }
+    ],
+    "non_crf": [
+      {
+        "assessment_id": 5,
+        "name": "Medical History",
+        "domain": "crf",
+        "mapProtocolSections": [
+          {
+            "id": "100",
+            "ischecked": true
+          },
+          {
+            "id": "101",
+            "ischecked": false
+          }
+        ]
+      }
+    ],
+    "idontknow": [
+      {
+        "assessment_id": 7,
+        "name": "Smoking",
+        "domain": "crf",
+        "mapProtocolSections": [
+          {
+            "id": "100",
+            "ischecked": true
+          },
+          {
+            "id": "101",
+            "ischecked": false
+          }
+        ]
+      }
+    ],
+    "visits": [
+      {
+        "visit_id": 1,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "10",
+        "folderName": "Screening",
+        "folderLevelDynamic": ""
+      },
+      {
+        "visit_id": 2,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "AE",
+        "folderName": "Adverse Event",
+        "folderLevelDynamic": ""
+      },
+      {
+        "visit_id": 3,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "MH",
+        "folderName": "Medical History",
+        "folderLevelDynamic": ""
+      },
+      {
+        "visit_id": 4,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "CM",
+        "folderName": "Concomitant Mediaction",
+        "folderLevelDynamic": ""
+      }, {
+        "visit_id": 5,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "99970",
+        "folderName": "Disposition",
+        "folderLevelDynamic": ""
+      }, {
+        "visit_id": 6,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "PR",
+        "folderName": "Non-drug therapies",
+        "folderLevelDynamic": ""
+      }, {
+        "visit_id": 7,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "UPV",
+        "folderName": "Unplanned visit",
+        "folderLevelDynamic": ""
+      },{
+        "visit_id": 8,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "PD",
+        "folderName": "Protocol Deviation",
+        "folderLevelDynamic": ""
+      },{
+        "visit_id": 9,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "eSAE",
+        "folderName": "ESAE",
+        "folderLevelDynamic": ""
+      },{
+        "visit_id": 10,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "WC",
+        "folderName": "Withdrawal of Informed Consent",
+        "folderLevelDynamic": ""
+      },{
+        "visit_id": 11,
+        "epoch": "",
+        "visitName": "",
+        "visitNumber": "",
+        "week": "",
+        "day": "",
+        "folderOID": "RSCN",
+        "folderName": "Rescreen",
+        "folderLevelDynamic": ""
+      }
+    ],
+    "AssessmentSchedule": [
+      {
+          "visit_id": 1,
+          "assessment_id": 1,
+          "is_checked": true
+      },
+      {
+          "visit_id": 2,
+          "assessment_id": 1,
+          "is_checked": true
+      },
+      {
+          "visit_id": 3,
+          "assessment_id": 2,
+          "is_checked": true
+      }
+    ],
+    "UserLists": [
+      {
+        "Name": "Heather Clark ",
+        "Designation": " Designation",
+        "Role": "Data Manager",
+        "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+      },
+      {
+        "Name": " Heather Clark",
+        "Designation": " Designation",
+        "Role": "DB developer",
+        "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+      },
+      {
+        "Name": " Heather Clark",
+        "Designation": " Designation",
+        "Role": "Clinical Scientist",
+        "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+      }
+    ]
+    
+  }

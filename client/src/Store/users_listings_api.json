@@ -1,0 +1,40 @@
+API endpoint URL- 
+-------------------------------------------
+Request Payload: {
+    "study_code": "CLAG525B2101",
+    "doc_types": [
+        "users_listings"
+    ]
+}
+-------------------------------------------
+Response Payload- 
+{
+    "status": "SUCCESS",
+    "code": 200,
+    "message": "The data retrieved successfully",
+    "results": {
+        "users_listings": [
+            {
+                "user_id":"1",
+                "Name": "Heather Clark ",
+                "Designation": " Designation",
+                "Role": "Data Manager",
+                "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+            },
+            {
+                "user_id":"2",
+                "Name": " Heather Clark",
+                "Designation": " Designation",
+                "Role": "DB developer",
+                "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+            },
+            {
+                "user_id":"3",
+                "Name": " Heather Clark",
+                "Designation": " Designation",
+                "Role": "Clinical Scientist",
+                "Img": "https://d17bobgtnxioyl.cloudfront.net/cdn/beautifulpeople/images/default_profile/signup_male.png"
+            }
+        ]
+    }
+}

@@ -1,0 +1,52 @@
+[
+    {
+        "Id" : "1",
+        "Dictionary_type" : "Race",
+        "Study_Code" : "CIDD0012401",
+        "Field" : "DMGOOID",
+        "Title" : "Field OID",
+        "Description" : [{
+            "Data1" : "African"
+        }]
+    },
+    {
+        "Id" : "2",
+        "Dictionary_type" : "Race",
+        "Study_Code" : "CIDD0012401",
+        "Field" : "DMGOOID",
+        "Title" : "Field OID",
+        "Description" : [{
+            "Data1" : "African"
+        }]
+    },
+    {
+        "Id" : "3",
+        "Dictionary_type" : "Sex",
+        "Study_Code" : "CIDD0012401",
+        "Field" : "DMGOOID",
+        "Title" : "Field OID",
+        "Description" : [{
+            "Data1" : "Male"
+        }]
+    },
+    {
+        "Id" : "4",
+        "Dictionary_type" : "Race",
+        "Study_Code" : "CIDD0012401",
+        "Field" : "DMGOOID",
+        "Title" : "Field OID",
+        "Description" : [{
+            "Data1" : "African"
+        }]
+    },
+    {
+        "Id" : "5",
+        "Dictionary_type" : "Race",
+        "Study_Code" : "CIDD0012401",
+        "Field" : "DMGOOID",
+        "Title" : "Field OID",
+        "Description" : [{
+            "Data1" : "African"
+        }]
+    }
+]
